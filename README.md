@@ -3,7 +3,7 @@ Repositorio creado para la Tarea_01 del curso de especialización en CIDEAD
 
 Este es el repositorio de GitHub para la tarea del módulo de Programación de Inteligencia Artificial. El objetivo es practicar cómo publicar y documentar un programa sencillo.
 
-El archivo hola_mundo.py muestra el mensaje Hola Mundo en la terminal. Solo requiere Python 3.
+El archivo Hola_Mundo.py muestra el mensaje Hola Mundo en la terminal. Solo requiere Python 3.
 
 Cómo ejecutarlo
 
