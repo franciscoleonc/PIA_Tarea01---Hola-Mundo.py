@@ -9,7 +9,7 @@ Cómo ejecutarlo
 
 Desde la carpeta en la que se encuentre el programa, ejecuta:
 
-python3 "Hola_Mundo.py"
+python3 Hola_Mundo.py
 
 Salida esperada:
 
